@@ -1,0 +1,10 @@
+{
+  "name": "multitenant-starter",
+  "private": true,
+  "workspaces": ["apps/server", "apps/web"],
+  "scripts": {
+    "dev": "npm run dev -w apps/server & npm run dev -w apps/web",
+    "build": "npm -w apps/server run build && npm -w apps/web run build",
+    "seed": "npm -w apps/server run seed"
+  }
+}
